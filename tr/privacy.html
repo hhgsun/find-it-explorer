@@ -23,9 +23,13 @@
 
       <div class="box">
         <p>
-          <strong>Kısaca:</strong> oyun hiçbir kişisel veri toplamaz. Hesap, reklam, uygulama içi satın alma, analiz ve
-          takip yoktur. Yalnızca çevrimiçi sıralamaya katılmayı seçersen oyun sonuçların, rastgele bir oyuncu
-          numarasıyla ve takma adın olmadan gönderilir (<a href="#leaderboard">aşağıya bak</a>).
+          <strong>Kısaca:</strong> oyunun kendisi hiçbir kişisel veri toplamaz. Hesap, uygulama içi satın alma, analiz
+          ve takip yoktur. Yalnızca çevrimiçi sıralamaya katılmayı seçersen oyun sonuçların, rastgele bir oyuncu
+          numarasıyla ve takma adın olmadan gönderilir (<a href="#leaderboard">aşağıya bak</a>). 1.4 sürümünden itibaren
+          ödül için Google AdMob'dan kısa videolar izlemeyi seçebilirsin; bu videolar asla kişiselleştirilmez (<a
+            href="#ads"
+            >aşağıya bak</a
+          >).
         </p>
       </div>
 
@@ -72,16 +76,46 @@
         satırını silelim.
       </p>
 
+      <h2 id="ads">Ödüllü videolar (1.4 sürümünden itibaren)</h2>
+      <p>
+        1.4 sürümünden itibaren oyun, Google'ın reklam hizmeti Google AdMob'dan kısa videolar sunar. Bir video yalnızca
+        "video izle" düğmesine dokunduğunda oynar; örneğin ücretsiz bir güç ya da çarkta fazladan bir çevirme için.
+        İzlemek her zaman isteğe bağlıdır; banner ya da oyunu bölen reklam yoktur.
+      </p>
+      <ul>
+        <li>
+          Her video isteği, yaşı ne olursa olsun her oyuncu için çocuklara yönelik olarak işaretlenir. Google bu durumda
+          yalnızca her yaşa uygun, kişiselleştirilmemiş reklamlar gösterir, reklam profili oluşturmaz ve isteği seni
+          takip etmek için kullanmaz.
+        </li>
+        <li>
+          Oyun, cihazının reklam kimliğini kullanmaz: Android'de bu izin kaldırılmıştır, iOS'ta oyun seni takip etmek
+          için izin istemez.
+        </li>
+        <li>
+          Google AdMob yalnızca ilk kez video istediğinde başlar. Videoyu sunmak, saymak ve sahtekârlığı önlemek için
+          Google; IP adresin (bundan ülkeni ya da bölgeni tahmin eder), cihaz türü, işletim sistemi, dil, uygulama ve
+          videoyla nasıl etkileşime girdiğin gibi teknik bilgiler alır. Takma adını da oyun ilerlemeni de almaz.
+        </li>
+        <li>
+          Google bu bilgileri kendi politikasına göre işler:
+          <a href="https://policies.google.com/technologies/partner-sites?hl=tr"
+            >Google'ın, hizmetlerini kullanan uygulamalardan gelen bilgileri nasıl kullandığı</a
+          >.
+        </li>
+      </ul>
+
       <h2>Yapmadıklarımız</h2>
       <ul>
         <li>
           Adını, e-postanı, konumunu, rehberini, fotoğraflarını, cihaz kimliklerini ya da başka bir kişisel veriyi
           toplamayız.
         </li>
-        <li>Reklam göstermeyiz ve oyun içinde bir şey satmayız.</li>
+        <li>Banner ya da oyunu bölen reklam göstermeyiz ve oyun içinde bir şey satmayız.</li>
         <li>
-          Oyunda analiz, hata raporlama ya da herhangi bir üçüncü taraf hizmeti kullanmayız; tek istisna, isteğe bağlı
-          çevrimiçi sıralamayı bizim için çalıştıran Supabase'dir.
+          Oyunda analiz, hata raporlama ya da herhangi bir üçüncü taraf hizmeti kullanmayız; istisnalar, isteğe bağlı
+          çevrimiçi sıralamayı bizim için çalıştıran Supabase ve isteğe bağlı ödüllü videoları sağlayan Google
+          AdMob'dur.
         </li>
         <li>Veri paylaşmayız ya da satmayız.</li>
       </ul>
@@ -89,8 +123,8 @@
       <h2>İzinler</h2>
       <ul>
         <li>
-          <strong>İnternet</strong>: yalnızca isteğe bağlı çevrimiçi sıralama için kullanılır. Oyun tamamen internetsiz
-          oynanır.
+          <strong>İnternet</strong>: yalnızca isteğe bağlı çevrimiçi sıralama ve isteğe bağlı ödüllü videolar için
+          kullanılır. Oyun tamamen internetsiz oynanır.
         </li>
         <li><strong>Titreşim</strong>: oynarken kısa dokunsal geri bildirim; oyunun ayarlarından kapatılabilir.</li>
         <li>
@@ -102,7 +136,9 @@
       <h2>Çocuklar</h2>
       <p>
         Oyun her yaştan oyuncuya uygundur. Çevrimiçi sıralama isteğe bağlıdır; ad, iletişim bilgisi ya da serbest metin
-        saklamaz ve oyuncular birbirine ulaşamaz. Bu yüzden çocuklar kişisel bilgi paylaşmadan katılabilir.
+        saklamaz ve oyuncular birbirine ulaşamaz. Bu yüzden çocuklar kişisel bilgi paylaşmadan katılabilir. Ödüllü
+        videolar her oyuncu için çocuklara yöneliktir: asla kişiselleştirilmez, her yaşa uygundur ve reklam kimliğini
+        kullanmaz.
       </p>
 
       <h2>Uygulama mağazaları</h2>
@@ -113,8 +149,8 @@
 
       <h2>Değişiklikler</h2>
       <p>
-        Gelecekteki bir sürüm yukarıdakilerden birini değiştirirse (örneğin reklam ya da satın alma eklerse), bu sayfa o
-        sürüm yayınlanmadan önce yeni bir yürürlük tarihiyle güncellenir.
+        Gelecekteki bir sürüm yukarıdakilerden birini değiştirirse (örneğin satın alma eklerse), bu sayfa o sürüm
+        yayınlanmadan önce yeni bir yürürlük tarihiyle güncellenir.
       </p>
 
       <h2>İletişim</h2>
